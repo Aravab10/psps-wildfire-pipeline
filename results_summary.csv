@@ -1,0 +1,11 @@
+design,outcome,estimate_pct,se,truth_pct,note
+naive,powerline,-90.89149690687634,,-98.0,confounded
+naive,other_human,8.857217693312352,,0.0,confounded
+naive,lightning,113.82287894777131,,0.0,confounded
+DiD (TWFE),powerline,-97.46323152619584,0.00046897679426264244,-98.0,"ATT=-0.01508, t=-32.2"
+DiD (TWFE),other_human,8.305321733348176,0.0006081989168143139,0.0,"ATT=+0.00096, t=+1.6"
+DiD (TWFE),lightning,-2.2654142678398834,0.0008377975950576434,0.0,"ATT=-0.00060, t=-0.7"
+DiD (TWFE),human,-52.25867578307764,0.0007691665421947068,,"ATT=-0.01412, t=-18.4"
+RD (fuzzy),powerline,-123.23686298116638,0.0013521134018150342,-98.0,first stage 0.04->0.88
+escape (naive),escape_prob,19.54016966767018,,0.0,selection on cause mix
+escape (adjusted),escape_prob,1.182212702711055,6.219890483609166,0.0,p=0.85
